@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition+Animation mini project</title>
+   <!---- <style>
+        .box{
+            width:100px;
+            height:100px;
+            background-color:orange;
+            animation: spin 2s infinite linear;
+            margin-bottom: 20px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .btn{
+            padding: 10px 20px;
+            background-color:rgb(197, 159, 224);
+            color:rgb(7, 7, 7);
+            border:none;
+            transition: 0.4s;
+        }
+        .btn:hover{
+            background-color:rgb(7, 7, 7);
+            color:rgb(197, 159, 224);
+            transform: scale(2);
+        }
+
+    </style>
+    <br/>
+    <br />-->
+    <style>
+        .loader{
+            width:70px;
+            height:70px;
+            border:5px solid rgb(225, 150, 200);
+            border-top:5px solid rgb(7, 7, 7);
+            border-radius:50%;
+            animation: spin 1s infinite linear;
+            margin:50px;
+        }
+        @keyframes spin{
+            0%{transform: rotate(0deg);}
+            100%{transform: rotate(360deg);}
+        }
+        
+        .box{
+            width:100px;
+            height:100px;
+            background-color:rgb(175, 221, 234);
+            position: relative;
+            margin:50px;
+            animation-name: bounce;
+            animation-duration:0.4s;
+            animation-direction:alternate;
+            animation-iteration-count: infinite;
+        }
+        @keyframes bounce{
+            0%{top:0px;}
+            100%{top:200px;}
+        }
+
+    </style>
+</head>
+<!--<body>
+    <div class="box"></div>
+    <button class="btn">Hover Me</button>
+</body>
+<br />-->
+<body>
+    <div class="loader"></div>
+    <br />
+    <div class="box"></div>
+</body>
+</html>
